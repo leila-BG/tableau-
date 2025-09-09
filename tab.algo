@@ -1,0 +1,22 @@
+ALGORITHM tableau 
+VAR
+    i:=0;
+    j:=0;
+    T1:tableau ;
+    T2:tableau ;
+    T3:tableau ;
+    n : INTEGER ;
+    k:=0;
+    s:=0 ;
+BEGIN
+ FOR i FROM 0 TO n-1 STEP step  DO
+    FOR j FROM 0 TO n-1 STEP step  DO
+        if T1[i]<> T2[j] then
+           T3[k]==T1[i];
+           k:=k+1;
+           s:=s+T3[k];
+           
+    END_FOR
+ END_FOR
+    set_instructions
+END
